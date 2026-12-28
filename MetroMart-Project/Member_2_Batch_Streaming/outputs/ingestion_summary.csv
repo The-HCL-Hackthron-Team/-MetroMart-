@@ -1,0 +1,6 @@
+file_name,raw_records,accepted_records,rejected_records,report_time
+customer_master.csv,2000,2000,0,2026-12-28T09:01:32.514328+00:00
+orders_batch.csv,20000,20000,0,2026-12-28T09:01:32.570859+00:00
+payments_batch.csv,20000,20000,0,2026-12-28T09:01:32.634505+00:00
+inventory_events.csv,2000,2000,0,2026-12-28T09:01:32.634505+00:00
+delivery_events.csv,1500,1500,0,2026-12-28T09:01:32.634505+00:00
