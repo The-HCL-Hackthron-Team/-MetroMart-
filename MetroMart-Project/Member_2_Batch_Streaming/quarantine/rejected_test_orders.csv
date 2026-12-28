@@ -1,0 +1,4 @@
+order_id,customer_id,product_id,order_timestamp,quantity,unit_price,rejection_reason
+,CUST002,PROD002,2026-12-28T11:00:00Z,3,200,Missing order_id
+BAD003,CUST003,PROD003,2026-12-28T12:00:00Z,invalid,300,Invalid quantity
+BAD004,CUST004,PROD004,2026-12-28T13:00:00Z,2,-100,Unit price cannot be negative

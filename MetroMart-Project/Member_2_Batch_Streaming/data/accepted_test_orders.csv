@@ -1,0 +1,2 @@
+order_id,customer_id,product_id,order_timestamp,quantity,unit_price
+BAD001,CUST001,PROD001,2026-12-28T10:00:00Z,2,500

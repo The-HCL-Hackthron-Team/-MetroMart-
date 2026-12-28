@@ -1,0 +1,6 @@
+source,total_records,accepted_records,rejected_records,rejection_rate_percent,ingestion_status,ingestion_time,freshness_minutes
+customer_master.csv,2000,2000,0,0.0,SUCCESS,2026-12-28T08:50:03.884003+00:00,68.87
+orders_batch.csv,20000,19984,16,0.08,SUCCESS,2026-12-28T08:50:03.960421+00:00,68.87
+payments_batch.csv,20000,19984,16,0.08,SUCCESS,2026-12-28T08:50:04.063459+00:00,68.87
+inventory_events.csv,2000,2000,0,0.0,SUCCESS,2026-12-28T08:50:04.072462+00:00,68.87
+delivery_events.csv,1500,1500,0,0.0,SUCCESS,2026-12-28T08:50:04.082797+00:00,68.87
