@@ -1,0 +1,26 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": [
+        "arn:aws:s3:::BUCKET/raw/*",
+        "arn:aws:s3:::BUCKET/manifest/*"
+      ]
+    },
+    {
+      "Effect": "Allow",
+      "Action": [
+        "kms:Decrypt",
+        "kms:GenerateDataKey"
+      ],
+      "Resource": "KEY_ARN"
+    },
+    {
+      "Effect": "Deny",
+      "Action": "s3:DeleteObject*",
+      "Resource": "arn:aws:s3:::BUCKET/*"
+    }
+  ]
+}

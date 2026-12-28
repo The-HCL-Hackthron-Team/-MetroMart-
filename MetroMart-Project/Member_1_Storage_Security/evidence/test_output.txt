@@ -1,0 +1,6 @@
+Delivery 1: 1 curated, 1 quarantined
+Delivery 2: 1 curated, 0 quarantined
+Test 1, first raw file unchanged: True
+Test 2, zones are separate: True
+Test 3, AccessDenied: analytics cannot write raw/hack.csv
+Test 4, email visible in curated: False
